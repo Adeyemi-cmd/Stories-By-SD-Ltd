@@ -1,36 +1,18 @@
 import ReactDOM from "react-dom/client";
-import { createBrowserRouter, RouterProvider, Outlet } from "react-router-dom";
-import ScrollToTop from "./ScrollToTop";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
 // general css
 import "./index.css";
-import Navbar from "./components/Navbar/Navbar";
+import AppLayout from "./AppLayout";
 
 //pages
-import Services from "./pages/Services/Seviices";
+import Services from "./pages/Services/Services";
 import Work from "./pages/Work/Work";
 import About from "./pages/About/About";
 import Blog from "./pages/Blog/Blog";
-import Imapact from "./pages/Imapact/Imapact";
+import Impact from "./pages/Impact/Impact";
 import BlogPost from "./pages/Blog/BlogPost";
 import Contact from "./pages/Contact/Contact";
-
-// Layout component to include ScrollToTop
-const AppLayout: React.FC = () => {
-  return (
-    <>
-      {" "}
-      <div className="app_layout">
-        <ScrollToTop />
-        <Navbar />
-        <main className="main_content">
-          <Outlet />
-        </main>
-        {/* <Footer /> */}
-      </div>
-    </>
-  );
-};
 
 const router = createBrowserRouter([
   {
@@ -50,7 +32,7 @@ const router = createBrowserRouter([
       },
       {
         path: "/impact",
-        element: <Imapact />,
+        element: <Impact />,
       },
       {
         path: "/blog",

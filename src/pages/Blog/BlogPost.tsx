@@ -1,13 +1,13 @@
 import { Link } from "react-router-dom";
 import "./Blog.css";
-import faceScreen from "../../assets/images/facescreen.svg";
+import faceScreen from "../../assets/images/facescreen.jpeg";
 import arrow from "../../assets/images/arrowblog.svg";
 
-export default function blogPost() {
+export default function BlogPost() {
   const table = [
     { id: 1, description: "DATE", text: "JUNE 21, 2023" },
     { id: 2, description: "CATEGORY", text: "Marketing" },
-    { id: 3, description: "READING TIIME", text: "4 Min" },
+    { id: 3, description: "READING TIME", text: "4 Min" },
   ];
 
   return (
@@ -46,12 +46,12 @@ export default function blogPost() {
             brand, we make sure your marketing tells a story that sticks.
           </p>
           <button className="blogPostBtn">
-            <div className="custume_arrow">
+            <div className="custom_arrow">
               <img src={arrow} alt="arrow" />
             </div>{" "}
             READ MORE
           </button>
-          <img src={faceScreen} alt="avatar" className="facescreen" />
+          <img src={faceScreen} alt="Workspace" className="facescreen" loading="lazy" decoding="async" />
         </div>
 
         <div className="why_we_exist">

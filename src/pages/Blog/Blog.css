@@ -237,7 +237,7 @@
   cursor: pointer;
 }
 
-.custume_arrow {
+.custom_arrow {
   background: #000;
   width: 40px;
   height: 40px;
@@ -247,7 +247,7 @@
   border-radius: 100vmax;
 }
 
-.custume_arrow img {
+.custom_arrow img {
   transform: rotate(139deg);
 }
 

@@ -1,14 +1,14 @@
 import "./Impact.css";
-import gathering from "../../assets/images/impactPicture.svg";
+import gathering from "../../assets/images/impactPicture.jpeg";
 
-export default function Imapact() {
+export default function Impact() {
   return (
     <>
       <section className="impact_even_con">
         <div className="impact_hero_con">
           <h1>Empowering Women-Owned Small Businesses</h1>
-          <div className="impact_gatheing_picture">
-            <img src={gathering} alt="Gathering" />
+          <div className="impact_gathering_picture">
+            <img src={gathering} alt="Women-owned small business founders collaborating" decoding="async" />
           </div>
           <p>
             Our core mission is to drive growth for medium-sized and early-stage

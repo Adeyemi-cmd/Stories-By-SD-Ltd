@@ -1,7 +1,7 @@
 import "./About.css";
 
 // images
-import Picture from "./../../assets/images/Picture.svg";
+import Picture from "./../../assets/images/Picture.jpeg";
 import Icon from "./../../assets/images/icon.svg";
 
 export default function About() {
@@ -47,7 +47,7 @@ export default function About() {
         <section>
           <div className="picture_even_container">
             <div className="picture_container">
-              <img src={Picture} alt="Picture" />
+              <img src={Picture} alt="Principal Consultant" loading="lazy" decoding="async" />
             </div>
             <div className="text_container">
               <h3>Principal Consultant</h3>

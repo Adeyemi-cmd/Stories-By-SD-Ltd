@@ -124,7 +124,7 @@ export default function Work() {
                 <div className="work_profile_text">
                   <img src={Profile4} alt="Profile" loading="lazy" decoding="async" />
                   <div className="work_text">
-                    <h4>Dave taylor</h4>
+                    <h4>Dave Taylor</h4>
                     <small>CEO - Total one logistics inc</small>
                   </div>
                 </div>
@@ -165,7 +165,7 @@ export default function Work() {
                 <h3>Strategic & clear!</h3>
                 <p>
                   Moyo has an exceptional talent for crafting clear, compelling
-                  marketing strategies tailored to a compan's growth phase. At
+                  marketing strategies tailored to a company's growth phase. At
                   Vendease, her strategic insights and ability to streamline our
                   messaging allowed us to focus on scaling while she built a
                   results-driven marketing framework. Moyosola is the expert to

@@ -29,7 +29,7 @@
   --work-grid-color7: #000000;
   --work-grid-color8: #edf397;
   --small-font-color: #151515;
-  --wok-profile-color: #f9f9f9;
+  --work-profile-color: #f9f9f9;
 }
 
 .work_even_container {
@@ -132,7 +132,7 @@
 }
 
 .work_profile {
-  background-color: var(--wok-profile-color);
+  background-color: var(--work-profile-color);
   padding: var(--padding2);
 }
 
@@ -144,7 +144,6 @@
 
 .work_text small {
   font-size: var(--fs-300);
-  text-decoration: cadetblue;
 }
 
 .work_profile h3 {

@@ -4,15 +4,15 @@
 :root {
   --impact-odd-container: 1312px;
   --impact-even-container: 1116px;
-  --imapct-inline-padding: 1rem;
+  --impact-inline-padding: 1rem;
 
-  --imapact-hero-padding-top: 10rem;
-  --imapact-hero-padding-bottom: 3rem;
+  --impact-hero-padding-top: 10rem;
+  --impact-hero-padding-bottom: 3rem;
 
   --font-family: "Manrope", sans-serif;
 
-  --imapct-h1-fs: 3.75rem;
-  --imapct-h1-fw: 300;
+  --impact-h1-fs: 3.75rem;
+  --impact-h1-fw: 300;
   --impact-p-fs: 1.125rem;
   --impact-p-fw: 300;
 }
@@ -20,7 +20,7 @@
 .impact_even_con {
   width: min(
     var(--impact-even-container),
-    100% - var(--imapct-inline-padding) * 2
+    100% - var(--impact-inline-padding) * 2
   );
   margin-inline: auto;
   padding: clamp(5rem, 8vw, 10rem) 0 clamp(2rem, 3vw, 3rem);
@@ -28,15 +28,15 @@
 
 .impact_hero_con h1 {
   font-size: clamp(2rem, 5vw, 3.75rem);
-  font-weight: var(--imapct-h1-fw);
+  font-weight: var(--impact-h1-fw);
   line-height: 1.2;
 }
 
-.impact_gatheing_picture {
+.impact_gathering_picture {
   padding-block: clamp(1.5em, 3vw, 2em);
 }
 
-.impact_gatheing_picture img {
+.impact_gathering_picture img {
   width: 100%;
 }
 
@@ -51,7 +51,7 @@
 .impact_action {
   width: min(
     var(--impact-even-container),
-    100% - var(--imapct-inline-padding) * 2
+    100% - var(--impact-inline-padding) * 2
   );
   margin-inline: auto;
   padding-block: clamp(2rem, 3vw, 3rem);
@@ -59,7 +59,7 @@
 
 .impact_action h2 {
   font-size: clamp(1.5rem, 4vw, 2.5rem);
-  font-weight: var(--imapct-h1-fw);
+  font-weight: var(--impact-h1-fw);
 }
 
 @media (max-width: 50em) {

@@ -1,42 +1,10 @@
 import { Link } from "react-router-dom";
 import "./Blog.css";
-// import HoverEffect from "../../components/HoverEffect/HoverEffect";
 
-// import vemus1 from "../../assets/images/venus1.svg";
-// import vemus2 from "../../assets/images/venus2.svg";
-// import vemus3 from "../../assets/images/venus3.svg";
-// import human from "../../assets/images/human.svg";
-import minCom from "../../assets/images/miniCom.svg";
+import minCom from "../../assets/images/miniCom.jpeg";
 import Arrrow from "../../assets/images/arrowblog.svg";
 
 export default function Blog() {
-  // const cards = [
-  //   {
-  //     id: 1,
-  //     image: vemus1,
-  //     description:
-  //       "Creating a Consistent Brand Identity Across All Touchpoints",
-  //     buttonText: "Read",
-  //     bg_color: "#E9E5F3",
-  //   },
-  //   {
-  //     id: 2,
-  //     image: vemus2,
-  //     description:
-  //       "Creating a Consistent Brand Identity Across All Touchpoints",
-  //     buttonText: "Read",
-  //     bg_color: "#F9F9F9",
-  //   },
-  //   {
-  //     id: 3,
-  //     image: vemus3,
-  //     description:
-  //       "Creating a Consistent Brand Identity Across All Touchpoints",
-  //     buttonText: "Read",
-  //     bg_color: "#E0EDF5",
-  //   },
-  // ];
-
   const posts = [
     {
       id: 1,
@@ -92,7 +60,7 @@ export default function Blog() {
             {posts.map((eachCon) => (
               <div className="blog_content" key={eachCon.id}>
                 <div className="blog_image">
-                  <img src={eachCon.image} alt="computer preview" />
+                  <img src={eachCon.image} alt="computer preview" loading="lazy" decoding="async" />
                 </div>
                 <div className="blog_text">
                   <h1>{eachCon.description}</h1>
@@ -109,32 +77,6 @@ export default function Blog() {
           </div>
         </div>
       </section>
-
-      {/* <section>
-        <div className="latest_news_container">
-          <div className="latest_news_text">
-            <h4>Latest news</h4>
-          </div>
-
-          <div className="card_grid">
-            {cards.map((card) => (
-              <div
-                key={card.id}
-                className="card"
-                style={{ background: card.bg_color }}
-              >
-                <HoverEffect>
-                  <img src={card.image} alt="" className="card_image" />
-                </HoverEffect>
-                <h3>{card.description}</h3>
-                <Link to="/blog/post" className="card_link">
-                  <button className="card_btn">{card.buttonText}</button>
-                </Link>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section> */}
     </>
   );
 }
