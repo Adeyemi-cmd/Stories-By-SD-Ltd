@@ -270,6 +270,13 @@
   flex-direction: column;
   gap: 2em;
 }
+
+.why_socials a {
+  color: inherit;
+  text-decoration: none;
+  display: inline-flex;
+}
+
 .why_socials i {
   font-size: clamp(1.25rem, 3vw, 1.5rem);
 }
@@ -332,18 +339,6 @@ ol li {
   padding-bottom: 0.5em;
   font-family: "Manrope", sans-serif;
   font-weight: lighter;
-}
-
-.footer_blog {
-  background: #f0f9e6;
-}
-
-.footer_blog_con p {
-  font-weight: lighter;
-}
-
-.strong {
-  font-weight: 600;
 }
 
 @media (max-width: 64em) {

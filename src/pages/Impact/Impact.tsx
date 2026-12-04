@@ -22,10 +22,6 @@ export default function Impact() {
           </p>
         </div>
       </section>
-
-      <section className="impact_action">
-        <h2>Impact in Action</h2>
-      </section>
     </>
   );
 }

@@ -1,0 +1,97 @@
+footer {
+  padding-block: 3em;
+}
+
+.footer_bg_color {
+  width: min(var(--odd-container-width, 1312px), 100% - var(--container-padding, 1rem) * 2);
+  margin-inline: auto;
+  padding-block: 3rem;
+  background-color: var(--footer-color, #e9e5f3);
+}
+
+.footer_width {
+  width: min(var(--footer-width, 928px), 100% - var(--container-padding, 1rem) * 2);
+  margin-inline: auto;
+}
+
+.footer_width * + * {
+  padding-block: 1em;
+}
+
+.footer_width h1 {
+  font-size: clamp(1.9rem, 5vw, 4rem);
+  font-weight: var(--font-weight300, 300);
+  text-transform: capitalize;
+}
+
+.footer_width p {
+  font-size: clamp(1rem, 2vw, 1.5rem);
+  font-weight: var(--font-weight300, 300);
+  text-transform: capitalize;
+}
+
+.footer_button {
+  background-color: var(--button-color, #000000);
+  color: var(--general-fs-color2, #ffffff);
+  border: 2px solid #000;
+  border-radius: 100vmax;
+  padding: 0.75rem 2rem;
+  font-size: 0.875rem;
+  text-transform: capitalize;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  z-index: 1;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+}
+
+.footer_button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: #ffffff;
+  z-index: 0;
+  border-radius: 100vmax;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.4s ease;
+}
+
+.footer_button:hover::before {
+  transform: scaleY(1);
+}
+
+.footer_button:hover {
+  color: #000000;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.footer_button span {
+  position: relative;
+  z-index: 2;
+}
+
+.footer_blog {
+  background: #f0f9e6;
+}
+
+.footer_blog_con p {
+  font-weight: lighter;
+}
+
+.strong {
+  font-weight: 600;
+}
+
+@media (max-width: 50em) {
+  .footer_width h1 {
+    line-height: 1.2;
+  }
+}
+
+@media (max-width: 30em) {
+  .footer_width h1 {
+    font-size: clamp(1.5rem, 6vw, 1.9rem);
+  }
+}

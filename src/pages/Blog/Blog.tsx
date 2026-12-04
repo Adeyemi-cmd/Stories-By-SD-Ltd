@@ -17,39 +17,6 @@ export default function Blog() {
       icon: Arrrow,
       path: "/blog/post-1",
     },
-    {
-      id: 2,
-      image: minCom,
-      description:
-        "Introducing Stories by SD: Your Marketing Partner for Growth Without the Overhead",
-      pText:
-        "In today's fast-moving digital world, early-stage tech founders and growing businesses face a common dilemma: they need brilliant marketing to scale, but don’t have the bandwidth, or the budget for a full in-house team. That's where Stories by SD comes in.",
-      readMoreBtn: "Read More",
-      icon: Arrrow,
-      path: "/blog/post-1",
-    },
-    {
-      id: 3,
-      image: minCom,
-      description:
-        "Introducing Stories by SD: Your Marketing Partner for Growth Without the Overhead",
-      pText:
-        "In today's fast-moving digital world, early-stage tech founders and growing businesses face a common dilemma: they need brilliant marketing to scale, but don’t have the bandwidth, or the budget for a full in-house team. That's where Stories by SD comes in.",
-      readMoreBtn: "Read More",
-      icon: Arrrow,
-      path: "/blog/post-1",
-    },
-    {
-      id: 4,
-      image: minCom,
-      description:
-        "Introducing Stories by SD: Your Marketing Partner for Growth Without the Overhead",
-      pText:
-        "In today's fast-moving digital world, early-stage tech founders and growing businesses face a common dilemma: they need brilliant marketing to scale, but don’t have the bandwidth, or the budget for a full in-house team. That's where Stories by SD comes in.",
-      readMoreBtn: "Read More",
-      icon: Arrrow,
-      path: "/blog/post-1",
-    },
   ];
 
   return (

@@ -13,6 +13,7 @@ import Blog from "./pages/Blog/Blog";
 import Impact from "./pages/Impact/Impact";
 import BlogPost from "./pages/Blog/BlogPost";
 import Contact from "./pages/Contact/Contact";
+import NotFound from "./pages/NotFound/NotFound";
 
 const router = createBrowserRouter([
   {
@@ -45,6 +46,10 @@ const router = createBrowserRouter([
       {
         path: "/contact",
         element: <Contact />,
+      },
+      {
+        path: "*",
+        element: <NotFound />,
       },
     ],
   },

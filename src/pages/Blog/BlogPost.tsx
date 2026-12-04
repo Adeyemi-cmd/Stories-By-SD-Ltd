@@ -1,9 +1,13 @@
-import { Link } from "react-router-dom";
 import "./Blog.css";
 import faceScreen from "../../assets/images/facescreen.jpeg";
 import arrow from "../../assets/images/arrowblog.svg";
 
 export default function BlogPost() {
+  const scrollToArticle = () => {
+    document
+      .getElementById("why-we-exist")
+      ?.scrollIntoView({ behavior: "smooth" });
+  };
   const table = [
     { id: 1, description: "DATE", text: "JUNE 21, 2023" },
     { id: 2, description: "CATEGORY", text: "Marketing" },
@@ -45,7 +49,11 @@ export default function BlogPost() {
             building traction, launching a new product, or refreshing your
             brand, we make sure your marketing tells a story that sticks.
           </p>
-          <button className="blogPostBtn">
+          <button
+            type="button"
+            className="blogPostBtn"
+            onClick={scrollToArticle}
+          >
             <div className="custom_arrow">
               <img src={arrow} alt="arrow" />
             </div>{" "}
@@ -54,11 +62,32 @@ export default function BlogPost() {
           <img src={faceScreen} alt="Workspace" className="facescreen" loading="lazy" decoding="async" />
         </div>
 
-        <div className="why_we_exist">
+        <div className="why_we_exist" id="why-we-exist">
           <div className="why_socials">
-            <i className="bx bxl-twitter"></i>
-            <i className="bx bxl-facebook-circle"></i>
-            <i className="bx bxl-instagram"></i>
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow Stories by SD on Twitter"
+            >
+              <i className="bx bxl-twitter" aria-hidden="true"></i>
+            </a>
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow Stories by SD on Facebook"
+            >
+              <i className="bx bxl-facebook-circle" aria-hidden="true"></i>
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow Stories by SD on Instagram"
+            >
+              <i className="bx bxl-instagram" aria-hidden="true"></i>
+            </a>
           </div>
           <div className="why_content">
             <div className="exist">
@@ -127,29 +156,6 @@ export default function BlogPost() {
           </div>
         </div>
       </div>
-
-      <footer>
-        <div className="odd_container footer_bg_color footer_blog">
-          <div className="footer_width footer_blog_con">
-            <h1>Let's Build Your Story</h1>
-            <p>
-              At Stories by SD, we believe that great marketing starts with a
-              great story—and we're here to help you tell yours.
-            </p>
-            <p>
-              Ready to scale smart, not scrappy?{" "}
-              <strong className="strong">
-                Let's write your next chapter—together.
-              </strong>
-            </p>
-            <Link to={"/contact"}>
-              <button className="button footer_button">
-                <span>Get in touch</span>
-              </button>
-            </Link>
-          </div>
-        </div>
-      </footer>
     </>
   );
 }

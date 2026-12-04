@@ -1,7 +1,5 @@
 import "./Services.css";
 
-import { Link } from "react-router-dom";
-
 export default function Services() {
   return (
     <>
@@ -133,23 +131,6 @@ export default function Services() {
           </div>
         </section>
       </main>
-
-      <footer>
-        <div className="odd_container footer_bg_color">
-          <div className="footer_width">
-            <h1>Let's craft a powerful story for your brand together.</h1>
-            <p>
-              Ready to see the impact of a strong marketing strategy? Request a
-              consultation today!
-            </p>
-            <Link to={"/contact"}>
-              <button className="button footer_button">
-                <span>Get in touch</span>
-              </button>
-            </Link>
-          </div>
-        </div>
-      </footer>
     </>
   );
 }
